@@ -1,0 +1,342 @@
+[
+  {
+    "id": "animal",
+    "url": "avatars/animal.webp"
+  },
+  {
+    "id": "animel_girl",
+    "url": "avatars/animel_girl.webp"
+  },
+  {
+    "id": "asian_girl",
+    "url": "avatars/asian_girl.webp"
+  },
+  {
+    "id": "astro_girl",
+    "url": "avatars/astro_girl.webp"
+  },
+  {
+    "id": "attitude_girl",
+    "url": "avatars/attitude_girl.webp"
+  },
+  {
+    "id": "biker_boy",
+    "url": "avatars/biker_boy.webp"
+  },
+  {
+    "id": "black_boy",
+    "url": "avatars/black_boy.webp"
+  },
+  {
+    "id": "black_girl",
+    "url": "avatars/black_girl.webp"
+  },
+  {
+    "id": "bold_glass_boy",
+    "url": "avatars/bold_glass_boy.webp"
+  },
+  {
+    "id": "boy_cut_girl",
+    "url": "avatars/boy_cut_girl.webp"
+  },
+  {
+    "id": "boy_ghost",
+    "url": "avatars/boy_ghost.webp"
+  },
+  {
+    "id": "brain_black_girl",
+    "url": "avatars/brain_black_girl.webp"
+  },
+  {
+    "id": "brown_girl",
+    "url": "avatars/brown_girl.webp"
+  },
+  {
+    "id": "brown_happy_girl",
+    "url": "avatars/brown_happy_girl.webp"
+  },
+  {
+    "id": "bull_girl",
+    "url": "avatars/bull_girl.webp"
+  },
+  {
+    "id": "bunny_girl",
+    "url": "avatars/bunny_girl.webp"
+  },
+  {
+    "id": "cap_designer_boy",
+    "url": "avatars/cap_designer_boy.webp"
+  },
+  {
+    "id": "cap_gamer",
+    "url": "avatars/cap_gamer.webp"
+  },
+  {
+    "id": "cap_ghost",
+    "url": "avatars/cap_ghost.webp"
+  },
+  {
+    "id": "cap_ghosts",
+    "url": "avatars/cap_ghosts.webp"
+  },
+  {
+    "id": "cat_girl",
+    "url": "avatars/cat_girl.webp"
+  },
+  {
+    "id": "cirle_cap_boy",
+    "url": "avatars/cirle_cap_boy.webp"
+  },
+  {
+    "id": "content_creator_boy",
+    "url": "avatars/content_creator_boy.webp"
+  },
+  {
+    "id": "data_scientest_girl",
+    "url": "avatars/data_scientest_girl.webp"
+  },
+  {
+    "id": "dentist_boy",
+    "url": "avatars/dentist_boy.webp"
+  },
+  {
+    "id": "designer_girl",
+    "url": "avatars/designer_girl.webp"
+  },
+  {
+    "id": "dog_girl",
+    "url": "avatars/dog_girl.webp"
+  },
+  {
+    "id": "dsigner_men",
+    "url": "avatars/dsigner_men.webp"
+  },
+  {
+    "id": "eastern_girl",
+    "url": "avatars/eastern_girl.webp"
+  },
+  {
+    "id": "elephant_girl",
+    "url": "avatars/elephant_girl.webp"
+  },
+  {
+    "id": "fox_boy",
+    "url": "avatars/fox_boy.webp"
+  },
+  {
+    "id": "frog_men",
+    "url": "avatars/frog_men.webp"
+  },
+  {
+    "id": "ghost",
+    "url": "avatars/ghost.webp"
+  },
+  {
+    "id": "girl",
+    "url": "avatars/girl.webp"
+  },
+  {
+    "id": "girl_fox",
+    "url": "avatars/girl_fox.webp"
+  },
+  {
+    "id": "girl_ghost",
+    "url": "avatars/girl_ghost.webp"
+  },
+  {
+    "id": "girl_ghosts",
+    "url": "avatars/girl_ghosts.webp"
+  },
+  {
+    "id": "girls_ghost",
+    "url": "avatars/girls_ghost.webp"
+  },
+  {
+    "id": "glass_tech_boy",
+    "url": "avatars/glass_tech_boy.webp"
+  },
+  {
+    "id": "glasses_ghost",
+    "url": "avatars/glasses_ghost.webp"
+  },
+  {
+    "id": "glasses_ghosts",
+    "url": "avatars/glasses_ghosts.webp"
+  },
+  {
+    "id": "hairclip_girl",
+    "url": "avatars/hairclip_girl.webp"
+  },
+  {
+    "id": "happy_guy",
+    "url": "avatars/happy_guy.webp"
+  },
+  {
+    "id": "head_glass_boy",
+    "url": "avatars/head_glass_boy.webp"
+  },
+  {
+    "id": "hijabi_deer",
+    "url": "avatars/hijabi_deer.webp"
+  },
+  {
+    "id": "hr_girl",
+    "url": "avatars/hr_girl.webp"
+  },
+  {
+    "id": "indian_girl",
+    "url": "avatars/indian_girl.webp"
+  },
+  {
+    "id": "indian_men",
+    "url": "avatars/indian_men.webp"
+  },
+  {
+    "id": "manager_girl",
+    "url": "avatars/manager_girl.webp"
+  },
+  {
+    "id": "maneger_men",
+    "url": "avatars/maneger_men.webp"
+  },
+  {
+    "id": "marketing_girl",
+    "url": "avatars/marketing_girl.webp"
+  },
+  {
+    "id": "men_lion",
+    "url": "avatars/men_lion.webp"
+  },
+  {
+    "id": "muslim_girl",
+    "url": "avatars/muslim_girl.webp"
+  },
+  {
+    "id": "mustach_men",
+    "url": "avatars/mustach_men.webp"
+  },
+  {
+    "id": "old_glass_women",
+    "url": "avatars/old_glass_women.webp"
+  },
+  {
+    "id": "old_tortle",
+    "url": "avatars/old_tortle.webp"
+  },
+  {
+    "id": "old_women",
+    "url": "avatars/old_women.webp"
+  },
+  {
+    "id": "oval_men",
+    "url": "avatars/oval_men.webp"
+  },
+  {
+    "id": "owl_oldwomen",
+    "url": "avatars/owl_oldwomen.webp"
+  },
+  {
+    "id": "porrot_girl",
+    "url": "avatars/porrot_girl.webp"
+  },
+  {
+    "id": "punjabi_boy",
+    "url": "avatars/punjabi_boy.webp"
+  },
+  {
+    "id": "roblox_boy",
+    "url": "avatars/roblox_boy.webp"
+  },
+  {
+    "id": "scaf_girl",
+    "url": "avatars/scaf_girl.webp"
+  },
+  {
+    "id": "scifi_boy",
+    "url": "avatars/scifi_boy.webp"
+  },
+  {
+    "id": "scifi_guy",
+    "url": "avatars/scifi_guy.webp"
+  },
+  {
+    "id": "sheep_girl",
+    "url": "avatars/sheep_girl.webp"
+  },
+  {
+    "id": "sleeping_writer",
+    "url": "avatars/sleeping_writer.webp"
+  },
+  {
+    "id": "smart_boy",
+    "url": "avatars/smart_boy.webp"
+  },
+  {
+    "id": "sqaure_boy",
+    "url": "avatars/sqaure_boy.webp"
+  },
+  {
+    "id": "support_girl",
+    "url": "avatars/support_girl.webp"
+  },
+  {
+    "id": "tatto_girl",
+    "url": "avatars/tatto_girl.webp"
+  },
+  {
+    "id": "teacher",
+    "url": "avatars/teacher.webp"
+  },
+  {
+    "id": "tech_glass_boy",
+    "url": "avatars/tech_glass_boy.webp"
+  },
+  {
+    "id": "tech_guy",
+    "url": "avatars/tech_guy.webp"
+  },
+  {
+    "id": "teen_boy",
+    "url": "avatars/teen_boy.webp"
+  },
+  {
+    "id": "teen_cirle_girl",
+    "url": "avatars/teen_cirle_girl.webp"
+  },
+  {
+    "id": "teen_girl",
+    "url": "avatars/teen_girl.webp"
+  },
+  {
+    "id": "teen_girl2",
+    "url": "avatars/teen_girl2.webp"
+  },
+  {
+    "id": "teeth_boy",
+    "url": "avatars/teeth_boy.webp"
+  },
+  {
+    "id": "women",
+    "url": "avatars/women.webp"
+  },
+  {
+    "id": "writer_boy",
+    "url": "avatars/writer_boy.webp"
+  },
+  {
+    "id": "young_boy",
+    "url": "avatars/young_boy.webp"
+  },
+  {
+    "id": "young_girl",
+    "url": "avatars/young_girl.webp"
+  },
+  {
+    "id": "young_girls",
+    "url": "avatars/young_girls.webp"
+  },
+  {
+    "id": "zap_girl",
+    "url": "avatars/zap_girl.webp"
+  }
+]
